@@ -1,0 +1,63 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="faviconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#3B82F6" />
+      <stop offset="100%" stopColor="#06B6D4" />
+    </linearGradient>
+  </defs>
+  
+  {/* Background circle */}
+  <circle cx="50" cy="50" r="48" fill="url(#faviconGradient)" />
+  
+  {/* AI Brain Icon */}
+  <g transform="translate(50, 50)">
+    {/* Central brain core */}
+    <circle cx="0" cy="0" r="12" fill="white" />
+    
+    {/* Neural network connections */}
+    <g stroke="white" strokeWidth="2" fill="none" opacity="0.8">
+      {/* Top connections */}
+      <line x1="0" y1="-12" x2="0" y2="-20" />
+      <line x1="0" y1="-12" x2="-8" y2="-18" />
+      <line x1="0" y1="-12" x2="8" y2="-18" />
+      
+      {/* Right connections */}
+      <line x1="12" y1="0" x2="20" y2="0" />
+      <line x1="12" y1="0" x2="18" y2="-8" />
+      <line x1="12" y1="0" x2="18" y2="8" />
+      
+      {/* Bottom connections */}
+      <line x1="0" y1="12" x2="0" y2="20" />
+      <line x1="0" y1="12" x2="-8" y2="18" />
+      <line x1="0" y1="12" x2="8" y2="18" />
+      
+      {/* Left connections */}
+      <line x1="-12" y1="0" x2="-20" y2="0" />
+      <line x1="-12" y1="0" x2="-18" y2="-8" />
+      <line x1="-12" y1="0" x2="-18" y2="8" />
+    </g>
+    
+    {/* Neural nodes */}
+    <g fill="white">
+      {/* Top nodes */}
+      <circle cx="0" cy="-20" r="3" />
+      <circle cx="-8" cy="-18" r="2" />
+      <circle cx="8" cy="-18" r="2" />
+      
+      {/* Right nodes */}
+      <circle cx="20" cy="0" r="3" />
+      <circle cx="18" cy="-8" r="2" />
+      <circle cx="18" cy="8" r="2" />
+      
+      {/* Bottom nodes */}
+      <circle cx="0" cy="20" r="3" />
+      <circle cx="-8" cy="18" r="2" />
+      <circle cx="8" cy="18" r="2" />
+      
+      {/* Left nodes */}
+      <circle cx="-20" cy="0" r="3" />
+      <circle cx="-18" cy="-8" r="2" />
+      <circle cx="-18" cy="8" r="2" />
+    </g>
+  </g>
+</svg>
